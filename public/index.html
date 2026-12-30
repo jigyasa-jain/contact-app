@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div id="authBox">
+    <h2 id="formTitle">Login</h2>
+    <input type="text" id="userName" placeholder="Username" class="hidden" />
+    <input type="email" id="email" placeholder="Email" />
+    <input type="password" id="password" placeholder="Password" />
+    <button onclick="submitAuth()" id="submitBtn">Login</button>
+    <p><button onclick="switchMode()" id="switchBtn">Go to Register</button></p>
+  </div>
+
+  <div id="appBox" class="hidden">
+    <h2>My Contacts <button onclick="logout()">Logout</button></h2>
+    <input type="text" id="nameInput" placeholder="Name" />
+    <input type="email" id="emailInput" placeholder="Email" />
+    <input type="text" id="phoneInput" placeholder="Phone" />
+    <label><input type="checkbox" id="favInput" /> Favorite</label>
+    <button onclick="addContact()">Add Contact</button>
+    <div id="list"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

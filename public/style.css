@@ -1,0 +1,109 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f6f9;
+  color: #333;
+  max-width: 520px;
+  margin: 50px auto;
+  padding: 0 16px;
+}
+
+#authBox, #appBox {
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+  margin-bottom: 16px;
+  color: #1f2937;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+input:focus {
+  border-color: #0d9488;
+}
+
+label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  margin-bottom: 12px;
+  cursor: pointer;
+}
+
+button {
+  background-color: #0d9488;
+  color: #ffffff;
+  border: none;
+  padding: 9px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-right: 6px;
+  margin-top: 4px;
+  transition: background-color 0.2s;
+}
+
+button:hover {
+  background-color: #0f766e;
+}
+
+#switchBtn {
+  background: transparent;
+  color: #0d9488;
+  padding: 4px 0;
+  margin-top: 10px;
+  text-decoration: underline;
+}
+
+#switchBtn:hover {
+  background: transparent;
+  color: #115e59;
+}
+
+.contact {
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 14px;
+  margin-top: 14px;
+}
+
+.contact p {
+  font-size: 14px;
+  color: #4b5563;
+  margin-bottom: 6px;
+}
+
+.contact p strong {
+  font-size: 16px;
+  color: #111827;
+}
+
+.hidden {
+  display: none;
+}
